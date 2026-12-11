@@ -1,0 +1,18 @@
+en:
+  js:
+    file_drive:
+      title: "Downloads"
+      new_folder: "New folder"
+      folder_name: "Folder name"
+      create: "Create"
+      cancel: "Cancel"
+      upload: "Upload files"
+      uploading: "Uploading: %{name}"
+      download: "Download"
+      delete: "Delete"
+      confirm_delete_file: "Really delete the file “%{name}”?"
+      confirm_delete_folder: "Really delete the folder “%{name}”?"
+      empty: "This folder is empty."
+      col_name: "Name"
+      col_size: "Size"
+      col_date: "Added"

@@ -1,0 +1,16 @@
+plugins:
+  file_drive_enabled:
+    default: false
+    client: true
+  file_drive_view_groups:
+    type: group_list
+    list_type: compact
+    default: "10"
+    allow_any: false
+    refresh: true
+  file_drive_upload_groups:
+    type: group_list
+    list_type: compact
+    default: "1|2"
+    allow_any: false
+    refresh: true

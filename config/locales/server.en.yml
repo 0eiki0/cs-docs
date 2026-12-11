@@ -1,0 +1,9 @@
+en:
+  site_settings:
+    file_drive_enabled: "Enable the download area at /drive"
+    file_drive_view_groups: "Groups that can see the download area and download files (\"everyone\" includes anonymous visitors)"
+    file_drive_upload_groups: "Groups that can create folders and upload or delete files"
+  file_drive:
+    errors:
+      folder_not_empty: "The folder is not empty. Delete all files and subfolders first."
+      no_file: "No file was sent."

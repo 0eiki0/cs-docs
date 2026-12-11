@@ -1,0 +1,18 @@
+de:
+  js:
+    file_drive:
+      title: "Downloads"
+      new_folder: "Neuer Ordner"
+      folder_name: "Ordnername"
+      create: "Anlegen"
+      cancel: "Abbrechen"
+      upload: "Dateien hochladen"
+      uploading: "Lade hoch: %{name}"
+      download: "Herunterladen"
+      delete: "Löschen"
+      confirm_delete_file: "Datei „%{name}“ wirklich löschen?"
+      confirm_delete_folder: "Ordner „%{name}“ wirklich löschen?"
+      empty: "Dieser Ordner ist leer."
+      col_name: "Name"
+      col_size: "Größe"
+      col_date: "Hinzugefügt"

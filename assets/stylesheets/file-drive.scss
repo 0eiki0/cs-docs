@@ -1,0 +1,116 @@
+.file-drive {
+  max-width: 1000px;
+  margin: 1em auto;
+
+  &__header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75em;
+    margin-bottom: 1em;
+  }
+
+  &__breadcrumbs {
+    font-size: var(--font-up-2);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4em;
+
+    a {
+      color: var(--primary);
+    }
+    a:last-child {
+      font-weight: bold;
+    }
+  }
+
+  &__sep {
+    color: var(--primary-low-mid);
+  }
+
+  &__actions {
+    display: flex;
+    gap: 0.5em;
+  }
+
+  &__upload {
+    cursor: pointer;
+    margin: 0;
+  }
+
+  &__new-folder {
+    display: flex;
+    gap: 0.5em;
+    margin-bottom: 1em;
+
+    input[type="text"] {
+      margin: 0;
+      flex: 1;
+      max-width: 300px;
+    }
+  }
+
+  &__empty {
+    color: var(--primary-medium);
+    padding: 2em 0;
+    text-align: center;
+  }
+
+  &__table {
+    width: 100%;
+    border-collapse: collapse;
+
+    th {
+      text-align: left;
+      color: var(--primary-medium);
+      font-weight: normal;
+      border-bottom: 1px solid var(--primary-low);
+      padding: 0.5em;
+    }
+
+    td {
+      padding: 0.5em;
+      border-bottom: 1px solid var(--primary-low);
+      vertical-align: middle;
+    }
+  }
+
+  &__row:hover {
+    background: var(--primary-very-low);
+  }
+
+  &__row--folder .d-icon-folder {
+    color: var(--tertiary);
+  }
+
+  &__name a {
+    color: var(--primary);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5em;
+    word-break: break-word;
+  }
+
+  &__size,
+  &__date {
+    color: var(--primary-medium);
+    white-space: nowrap;
+  }
+
+  &__user {
+    color: var(--primary-medium);
+  }
+
+  &__row-actions {
+    text-align: right;
+    white-space: nowrap;
+  }
+
+  @media (max-width: 600px) {
+    &__date {
+      display: none;
+    }
+  }
+}

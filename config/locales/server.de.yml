@@ -1,0 +1,9 @@
+de:
+  site_settings:
+    file_drive_enabled: "Download-Bereich unter /drive aktivieren"
+    file_drive_view_groups: "Gruppen, die den Download-Bereich sehen und Dateien herunterladen dürfen (\"everyone\" = auch Gäste)"
+    file_drive_upload_groups: "Gruppen, die Ordner anlegen sowie Dateien hochladen und löschen dürfen"
+  file_drive:
+    errors:
+      folder_not_empty: "Der Ordner ist nicht leer. Lösche zuerst alle Dateien und Unterordner."
+      no_file: "Es wurde keine Datei übermittelt."
